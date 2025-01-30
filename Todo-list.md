@@ -13,3 +13,5 @@
 * Adjust front clear front panel
 * Design display basel
 * Design power supply indicator panel
+* Add optocouplers to the 'pcb'
+* Add 24v to 3.3v input bridge resistor to the 'pcb'
