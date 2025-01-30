@@ -16,6 +16,8 @@
 * Add optocouplers to the 'pcb'
 * Add 24v to 3.3v input bridge resistor to the 'pcb'
 * Search molex 4 pin connector
+* Add count down setting
+* Add count down feature
 
 # Done
 * Buy pvc pipe and stubs
