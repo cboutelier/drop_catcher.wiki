@@ -6,7 +6,6 @@
 * Secure 24v to 5v
 * Wire 5v from reducer to display
 * Add din connector for the valve on the enclosure
-* Print part of the back with button
 * Add launch button on the display
 * Add a launch function to the firmware
 * Consider distance to calculate the timing
@@ -18,6 +17,9 @@
 * Search molex 4 pin connector
 * Add count down setting
 * Add count down feature
+
+# In progress
+* Print part of the back with button
 
 # Done
 * Buy pvc pipe and stubs
