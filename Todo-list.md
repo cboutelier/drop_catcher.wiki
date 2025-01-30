@@ -15,3 +15,4 @@
 * Design power supply indicator panel
 * Add optocouplers to the 'pcb'
 * Add 24v to 3.3v input bridge resistor to the 'pcb'
+* Search molex 4 pin connector
