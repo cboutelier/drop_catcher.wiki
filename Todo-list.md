@@ -1,4 +1,3 @@
-* Buy pvc pipe and stubs
 * Secure fitting to pvc pipe
 * Design parts to secure the valve on an enlarger body
 * Print High voltage / low voltage separator
@@ -16,3 +15,6 @@
 * Add optocouplers to the 'pcb'
 * Add 24v to 3.3v input bridge resistor to the 'pcb'
 * Search molex 4 pin connector
+
+# Done
+* Buy pvc pipe and stubs
