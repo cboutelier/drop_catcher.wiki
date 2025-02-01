@@ -1,8 +1,7 @@
 # To do
-* Secure fitting to pvc pipe
+
 * Design parts to secure the valve on an enlarger body
 * Secure 24v to 5v
-* Wire 5v from reducer to display
 * Add launch button on the display
 * Add a launch function to the firmware
 * Consider distance to calculate the timing
@@ -21,8 +20,10 @@
 
 # In progress
 * Print High voltage / low voltage separator
+* Secure fitting to pvc pipe
 
 # Done
 * Buy pvc pipe and stubs
 * Print part of the back with button
 * Add din connector for the valve on the enclosure
+* Wire 5v from reducer to display
