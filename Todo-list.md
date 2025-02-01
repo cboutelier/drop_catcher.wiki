@@ -21,6 +21,7 @@
 # In progress
 * Print High voltage / low voltage separator
 * Secure fitting to pvc pipe
+* Add a switch to power off the µc
 
 # Done
 * Buy pvc pipe and stubs
