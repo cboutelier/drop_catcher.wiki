@@ -1,16 +1,16 @@
 # To do
+* Add optocouplers to the 'pcb'
+* Add 24v to 3.3v input bridge resistor to the 'pcb'
 
-* Design parts to secure the valve on an enlarger body
-* Secure 24v to 5v
-* Add launch button on the display
-* Add a launch function to the firmware
-* Consider distance to calculate the timing
 * Adjust front clear front panel
 * Design display basel
 * Design power supply indicator panel
-* Add optocouplers to the 'pcb'
-* Add 24v to 3.3v input bridge resistor to the 'pcb'
-* Search molex 4 pin connector
+* Design parts to secure the valve on an enlarger body
+
+* Add launch button on the display
+* Add a launch function to the firmware
+* Consider distance to calculate the timing
+
 * Add count down setting / embedded
 * Add count down setting on display program
 * Add count down feature on display program.
@@ -22,6 +22,7 @@
 * Print High voltage / low voltage separator
 * Secure fitting to pvc pipe
 * Add a switch to power off the µc
+* Secure 24v to 5v
 
 # Done
 * Buy pvc pipe and stubs
