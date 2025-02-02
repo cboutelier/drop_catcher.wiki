@@ -22,10 +22,11 @@
 * Print High voltage / low voltage separator
 * Secure fitting to pvc pipe
 * Add a switch to power off the µc
-* Secure 24v to 5v
+
 
 # Done
 * Buy pvc pipe and stubs
 * Print part of the back with button
 * Add din connector for the valve on the enclosure
 * Wire 5v from reducer to display
+* Secure 24v to 5v
