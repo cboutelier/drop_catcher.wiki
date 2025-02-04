@@ -1,22 +1,19 @@
 # To do
-* Add optocouplers to the 'pcb'
+
 * Add 24v to 3.3v input bridge resistor to the 'pcb'
 
 * Adjust front clear front panel
 * Design display basel
 * Design power supply indicator panel
 * Design parts to secure the valve on an enlarger body
-
-* Add launch button on the display
 * Add a launch function to the firmware
 * Consider distance to calculate the timing
-
 * Add count down setting / embedded
-* Add count down setting on display program
-* Add count down feature on display program.
+
 * Add Display project into the global project
 * Do the Fritzing project
 * Add count down feature
+* Redesign esp32 enclosure to switch from lolin32
 
 # In progress
 * Print High voltage / low voltage separator
@@ -29,3 +26,7 @@
 * Wire 5v from reducer to display
 * Secure 24v to 5v
 * Add a switch to power off the µc
+* Add optocouplers to the 'pcb'
+* Add launch button on the display
+* Add count down setting on display program
+* Add count down feature on display program.
