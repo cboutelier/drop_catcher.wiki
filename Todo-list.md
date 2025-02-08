@@ -4,7 +4,6 @@
 
 * Adjust front clear front panel
 * Design display basel
-* Design power supply indicator panel
 * Design parts to secure the valve on an enlarger body
 * Add a launch function to the firmware
 * Consider distance to calculate the timing
@@ -18,6 +17,7 @@
 # In progress
 * Print High voltage / low voltage separator
 * Secure fitting to pvc pipe
+* Design power supply indicator panel
 
 # Done
 * Buy pvc pipe and stubs
