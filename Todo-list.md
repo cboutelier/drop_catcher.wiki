@@ -2,8 +2,7 @@
 
 * Add 24v to 3.3v input bridge resistor to the 'pcb'
 
-* Adjust front clear front panel
-* Design display basel
+
 * Design parts to secure the valve on an enlarger body
 * Add a launch function to the firmware
 * Consider distance to calculate the timing
@@ -12,7 +11,7 @@
 * Add Display project into the global project
 * Do the Fritzing project
 * Add count down feature
-* Redesign esp32 enclosure to switch from lolin32
+
 
 # In progress
 * Print High voltage / low voltage separator
@@ -30,3 +29,6 @@
 * Add launch button on the display
 * Add count down setting on display program
 * Add count down feature on display program.
+* Adjust front clear front panel
+* Design display basel
+* Redesign esp32 enclosure to switch from lolin32
