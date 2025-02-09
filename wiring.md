@@ -1,0 +1,1 @@
+![remote wiring Canon / fuji](https://www.doc-diy.net/photo/remote_pinout/canon_pinout.png)
