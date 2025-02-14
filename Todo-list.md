@@ -15,8 +15,7 @@
 
 # In progress
 * Print High voltage / low voltage separator
-* Secure fitting to pvc pipe
-* Design power supply indicator panel
+
 
 # Done
 * Buy pvc pipe and stubs
@@ -32,3 +31,5 @@
 * Adjust front clear front panel
 * Design display basel
 * Redesign esp32 enclosure to switch from lolin32
+* Secure fitting to pvc pipe
+* Design power supply indicator panel
