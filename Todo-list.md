@@ -1,17 +1,17 @@
 # To do
 
 * Add 24v to 3.3v input bridge resistor to the 'pcb'
-
-
 * Design parts to secure the valve on an enlarger body
-* Add a launch function to the firmware
 * Consider distance to calculate the timing
-* Add count down setting / embedded
-
 * Add Display project into the global project
 * Do the Fritzing project
 * Add count down feature
-
+* Display count down
+* Handle count down start from ui event
+* Handle count down stop from ui event
+* Consider sonor signal for count down
+* Wire trigger jack
+* Consider Freertos migration
 
 # In progress
 * Print High voltage / low voltage separator
@@ -33,3 +33,5 @@
 * Redesign esp32 enclosure to switch from lolin32
 * Secure fitting to pvc pipe
 * Design power supply indicator panel
+* Add count down setting / embedded
+* Add a launch function to the firmware
