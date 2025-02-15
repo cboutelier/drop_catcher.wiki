@@ -12,6 +12,8 @@
 * Consider sonor signal for count down
 * Wire trigger jack
 * Consider Freertos migration
+* Fix count down digit box height
+
 
 # In progress
 * Print High voltage / low voltage separator
