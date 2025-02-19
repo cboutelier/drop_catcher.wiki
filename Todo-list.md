@@ -12,7 +12,7 @@
 * Release many drops
 * Reintroduce eeprom with freertos
 * Push freertos branch
-
+* Current home page should only bé displayed at boot. 
 
 
 
