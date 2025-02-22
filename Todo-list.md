@@ -1,24 +1,24 @@
 # To do
 
 * Add 24v to 3.3v input bridge resistor to the 'pcb'
-* Design parts to secure the valve on an enlarger body
+
 
 * Add Display project into the global project
 * Do the Fritzing project
-
 
 * Consider sonor signal for count down
 * Wire trigger jack
 * Release many drops
 * Reintroduce eeprom with freertos
 * Push freertos branch
-* Current home page should only bé displayed at boot. 
+* Current home page should only be displayed at boot. 
 
 
 
 # In progress
 * Print High voltage / low voltage separator
 * Consider Freertos migration
+* Print valve mount
 
 # Done
 * Buy pvc pipe and stubs
@@ -44,3 +44,4 @@
 * Fix count down digit box height
 * Add count down feature
 * Consider distance to calculate the timing
+* Design parts to secure the valve on an enlarger body
